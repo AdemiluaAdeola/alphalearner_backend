@@ -1,5 +1,5 @@
 
-# alphalearner_backend
+### backend
 # 🧠 AlphaLearner – AI-Powered Study Assistant
 
 **AlphaLearner** is an AI-powered platform designed to help students plan, study, and track their academic progress. It integrates intelligent features like personalized quizzes, topic summaries, performance analytics, and a smart study planner tailored for students across different educational levels.
