@@ -33,6 +33,7 @@
 alphalearner/
 ├── api/                # Core API logic (quizzes, summaries, analytics, etc.)
 ├── users/              # Authentication and user profiles
+├── core/               # Course review feature for study reviews and revisions
 ├── blog/               # Blog feature for study tips and news
 ├── quiz/               # Quiz feature for study reviews
 ├── study_planner/      # Timetable and smart planner
